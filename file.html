@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engineering Lab Experiment</title>
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background:#4973a7;
+        margin:0;
+        padding:0;
+    }
+    .container{
+        width:900px;
+        margin:20px auto;
+        background:rgb(255, 244, 91);
+        box-shadow:0 0 10px rgba(0,0,0,0.2);
+        border-radius:6px;
+        overflow:hidden;
+    }
+    /* Top Header */
+    .top-header{
+        background:#418c1f;
+        color:white;
+        text-align:center;
+        padding:10px;
+        font-weight:bold;
+        letter-spacing:1px;
+    }
+    .main-title{
+        background:#2e6bb2;
+        color:rgb(227, 255, 69);
+        text-align:center;
+        padding:15px;
+        font-size:22px;
+        font-weight:bold;
+    }
+    .sub-title{
+        background:#3d7bd6;
+        color:rgb(127, 255, 23);
+        padding:8px 15px;
+        font-weight:bold;
+    }
+    .section{
+        padding:15px 25px;
+    }
+    h3{
+        color:#000000;
+        margin-top:10px;
+    }
+    .output-title{
+        background:#2e6bb2;
+        color:rgb(0, 0, 0);
+        padding:6px 10px;
+        margin:10px 0;
+        font-weight:bold;
+    }
+    /* FLOAT SECTION */
+    .float-img{
+        width:150px;
+        height:100px;
+        object-fit:cover;
+        margin:10px;
+    }
+    .left{
+        float:left;
+        margin-right: 40px;
+    }
+        margin-bottom: 40px;
+    .right{
+        float:left;
+    }
+    .clear{
+        clear:both;
+        align-content: center;
+    }
+    /* FLEXBOX SECTION */
+    .flex-container{
+        display:flex;
+        gap:20px;
+        justify-content:space-between;
+        margin-top:15px;
+    }
+    .card{
+        background:#6591ff;
+        padding:15px;
+        flex:1;
+        border-radius:6px;
+        box-shadow:0 2px 5px rgba(0,0,0,0.1);
+        text-align:left;
+    }
+    .card h4{
+        margin:0 0 10px 0;
+    }
+    .btn{
+        display:inline-block;
+        background:#2e6bb2;
+        color:white;
+        padding:6px 12px;
+        border-radius:4px;
+        text-decoration:none;
+        font-size:13px;
+        margin-top:10px;
+    }
+    /* GRID SECTION */
+    .grid-container{
+        display:grid;
+        /* grid-template-columns: 200px 1fr 200px;
+        grid-template-rows: 60px 200px 80px; */
+        gap:10px;
+        margin-top:15px;
+    }
+    .header{
+        grid-column:1/4;
+        background:#6a3dad;
+        color:white;
+        padding:15px;
+        text-align:center;
+        font-weight:bold;
+    }
+    .sidebar{
+        background:#2c7a7b;
+        color:white;
+        padding:20px;
+        text-align:center;
+        padding-bottom: 40px;
+    }
+    .content{
+        background:#6dbf73;
+        padding:20px;
+        text-align:center;
+        color:white;
+        font-weight:bold;
+    }
+    .aside{
+        background:#f4a62a;
+        padding:20px;
+        text-align:center;
+        color:white;
+        font-weight:bold;
+    }
+    .box{
+        padding:15px;
+        text-align:center;
+        color:white;
+        font-weight:bold;
+    }
+    .box1{ background:#d64545; }
+    .box2{ background:#2e6bb2; }
+    .box3{ background:#d64545; }
+    .footer{
+        padding:15px 25px;
+        font-size:14px;
+    }
+    .students{
+        display:flex;
+        justify-content:space-between;
+    }
+    .center{
+        float: left;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="top-header">
+        DAYANANDA SAGAR COLLEGE OF ENGINEERING
+    </div>
+    <div class="main-title">
+        Engineering Lab Experiment
+    </div>
+    <div class="sub-title">
+        Experiment: CSS Layout Techniques - Float, Flex, and Grid
+    </div>
+    <div class="section">
+        <p><b>Objective:</b> To understand and demonstrate the use of CSS Float, Flexbox, and
+CSS Grid layout techniques.</p>
+        <!-- Task 1 -->
+        <h3>Task 1: CSS Float</h3>
+        <p>Arrange the images with text using CSS Float.</p>
+        <div class="output-title">Output:</div>
+        <img src="https://picsum.photos/200/150?1" class="float-img left">
+        <p class="float-img left"><b>Floating Image</b><br>
+This is text wrapped around a floating image.</p>
+        <img src="https://picsum.photos/200/150?2" class="float-img right">
+        <p class="float-img right "><b>Another floating image</b><br>
+With text beside it.</p>
+        <div class="clear">
+        <img src="https://picsum.photos/200/150?3" class="float-img center" style="margin
+left:25%">
+        <p ><b>Floating Image</b><br>
+        More content wrapped with a floating image.</p>
+        </div>
+        <!-- Task 2 -->
+        <h3>Task 2: Flexbox Layout</h3>
+        <p>Create a responsive card layout using Flexbox.</p>
+        <div class="output-title">Output:</div>
+        <div class="flex-container">
+            <div class="card">
+                <h4>Card 1</h4>
+                <p>Flexbox card example.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+            <div class="card">
+                <h4>Card 2</h4>
+                <p>Another flex item.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+            <div class="card">
+                <h4>Card 3</h4>
+                <p>Flexible card layout.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+        <!-- Task 3 -->
+        <h3>Task 3: CSS Grid Layout</h3>
+        <p>Build a responsive grid layout using CSS Grid.</p>
+        <div class="output-title">Output:</div>
+        <div class="grid-container">
+            <div class="header">Header</div>
+            <div class="sidebar">Sidebar</div>
+            <div class="content">Content Area</div>
+            <div class="aside">Aside</div>
+            <div class="box box1">Box 1</div>
+            <div class="box box2">Box 2</div>
+            <div class="box box3">Box 3</div>
+        </div>
+    </div>
+    <div class="footer">
+        <p><b>Supervisor:</b> Prof. Yogesh </p>
+        <div class="students">
+            <div>
+                1. Kumar shivam &nbsp;&nbsp; Roll No: 1DS23IS079<br>
+                2. kushagra bhargava &nbsp;&nbsp; Roll No: 1DS23IS081
+            </div>
+            <div>
+                3. khushi singh &nbsp;&nbsp; Roll No: 1DS23IS075<br>
+                4. lakshay &nbsp;&nbsp; Roll No: 1DS23IS083
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
